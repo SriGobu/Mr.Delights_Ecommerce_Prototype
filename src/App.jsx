@@ -5,6 +5,7 @@ import useAppStore from "./Store/useAppStore";
 import Navbar from "./Components/Navbar";
 import Footer from "./Components/Footer";
 import Toast from "./Components/Toast";
+import PrototypeNotice from "./Components/PrototypeNotice";
 import Home from "./Pages/Home";
 import Shop from "./Pages/Shop";
 import ProductDetail from "./Pages/ProductDetail";
@@ -36,6 +37,7 @@ export default function App() {
       </main>
       <Footer />
       <Toast />
+      <PrototypeNotice />
     </div>
   );
 }
